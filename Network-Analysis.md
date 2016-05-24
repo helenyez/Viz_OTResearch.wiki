@@ -8,21 +8,21 @@ The Bipartite Network map and Blondel Community Detection were used to identify 
 Nodes  represent primary investigators and respective diagnosis descriptions. Edges represent relationships between nodes. Nodes  and Edges were color-coded based on similarities in research communities. Nodes , Node Labels and Edges were sized by number of references. Labels depicted PI name or Diagnosis and a number of references. 
 
 #### 1982-1989
-![1982-1989] (https://github.iu.edu/yyezeret/Viz_OTResearch/blob/master/images/1989.png) 
+![1982-1989] (https://github.com/helenyez/Viz_OTResearch/blob/master/images/1989.png) 
 
 #### 1982-1996
-![1982-1996] (https://github.iu.edu/yyezeret/Viz_OTResearch/blob/master/images/1996_1.png) 
+![1982-1996] (https://github.com/helenyez/Viz_OTResearch/blob/master/images/1996_1.png) 
 
 #### 1982-2003
-![1982-2003] (https://github.iu.edu/yyezeret/Viz_OTResearch/blob/master/images/2003.png) 
+![1982-2003] (https://github.com/helenyez/Viz_OTResearch/blob/master/images/2003.png) 
 
 #### 1982-2010
-![1982-2010] (https://github.iu.edu/yyezeret/Viz_OTResearch/blob/master/images/2010.png) 
+![1982-2010] (https://github.com/helenyez/Viz_OTResearch/blob/master/images/2010.png) 
 
 #### 1982-2016
-![1982-2016] (https://github.iu.edu/yyezeret/Viz_OTResearch/blob/master/images/Fruchterman2.png)
+![1982-2016] (https://github.com/helenyez/Viz_OTResearch/blob/master/images/Fruchterman2.png)
 
-![Activity Timeline](https://github.iu.edu/yyezeret/Viz_OTResearch/blob/master/images/activityTimeline.jpg)
+![Activity Timeline](https://github.com/helenyez/Viz_OTResearch/blob/master/images/activityTimeline.jpg)
 
 #### Key Insights
 
